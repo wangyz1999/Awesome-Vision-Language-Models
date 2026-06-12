@@ -247,6 +247,7 @@
 |[**MVBench: A Comprehensive Multi-modal Video Understanding Benchmark**](https://arxiv.org/pdf/2311.17005.pdf)||[Code](https://github.com/OpenGVLab/Ask-Anything)|
 |[**Text-Conditioned Resampler For Long Form Video Understanding**](https://arxiv.org/pdf/2312.11897.pdf)|||
 |[**Chat-UniVi: Unified Visual Representation Empowers Large Language Models with Image and Video Understanding**](https://arxiv.org/pdf/2311.08046.pdf)||[Code](https://github.com/PKU-YuanGroup/Chat-UniVi)|
+|[**GameplayQA: A Benchmarking Framework for Decision-Dense POV-Synced Multi-Video Understanding of 3D Virtual Agents**](https://arxiv.org/abs/2603.24329)|[Web](https://hats-ict.github.io/gameplayqa/)|[Code](https://github.com/HATS-ICT/GameplayQA)|
 ## Application
 ### 医疗
 | Paper                                             |  Project WebSite | Code |
